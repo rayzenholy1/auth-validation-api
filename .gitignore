@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.user
+*.db*
+*.mdf
+*.ldf
+*.log
+.env
+appsettings.Local.json
+TestResults/
